@@ -1,0 +1,5 @@
+scenario,repeats,mean,bias,sd,retained,coverage
+Complete,200,0.235634,0.001634,0.02889,1.0,0.94
+Random loss,200,0.235568,0.001568,0.03367,0.750392,0.955
+Education only,200,0.235906,0.001906,0.03685,0.773614,0.96
+Education and gap,200,0.09601,-0.13799,0.034949,0.7342,0.02

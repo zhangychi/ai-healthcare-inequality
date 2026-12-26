@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="Arial, sans-serif" role="img"><title>Can we recover a difference between stages?</title>
+<rect x="0" y="0" width="960" height="478" rx="14" fill="#f5f8f8"/>
+<rect x="34" y="30" width="16" height="5" rx="0" fill="#006e62"/>
+<text x="61" y="38" font-size="15" fill="#006e62" font-weight="700" text-anchor="start">SYNTHETIC DATA    /    METHOD CHECK</text>
+<text x="34" y="82" font-size="30" fill="#142e43" font-weight="700" text-anchor="start">Can we recover a difference between stages?</text>
+<text x="35" y="115" font-size="18" fill="#465f70" font-weight="400" text-anchor="start">Education slopes in a simulation with partial carryover. The last row is a paired contrast.</text>
+<rect x="23" y="327" width="910" height="46" rx="7" fill="#e1efeb"/>
+<rect x="240" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="240" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.0</text>
+<rect x="324" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="324" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.1</text>
+<rect x="408" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="408" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.2</text>
+<rect x="492" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="492" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.3</text>
+<rect x="576" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="576" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.4</text>
+<rect x="660" y="146" width="1" height="227" rx="0" fill="#cedbdf"/>
+<text x="660" y="399" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.5</text>
+<text x="35" y="168" font-size="18" fill="#142e43" font-weight="400" text-anchor="start">Literacy</text>
+<rect x="480.95736" y="160" width="74.75243999999999" height="4" rx="0" fill="#006e62"/>
+<circle cx="518.3340000000001" cy="162" r="7" fill="#006e62"/>
+<rect x="575.0" y="151" width="3" height="22" rx="0" fill="#b14a24"/>
+<text x="925" y="168" font-size="17" fill="#142e43" font-weight="400" text-anchor="end">0.331   [0.287, 0.376]</text>
+<text x="35" y="215" font-size="18" fill="#142e43" font-weight="400" text-anchor="start">Input</text>
+<rect x="455.30964000000006" y="207" width="90.42851999999999" height="4" rx="0" fill="#006e62"/>
+<circle cx="500.52348" cy="209" r="7" fill="#006e62"/>
+<rect x="541.4" y="198" width="3" height="22" rx="0" fill="#b14a24"/>
+<text x="925" y="215" font-size="17" fill="#142e43" font-weight="400" text-anchor="end">0.310   [0.256, 0.364]</text>
+<text x="35" y="262" font-size="18" fill="#142e43" font-weight="400" text-anchor="start">Reply</text>
+<rect x="263.44104" y="254" width="82.16712" height="4" rx="0" fill="#006e62"/>
+<circle cx="304.52459999999996" cy="256" r="7" fill="#006e62"/>
+<rect x="344.84000000000003" y="245" width="3" height="22" rx="0" fill="#b14a24"/>
+<text x="925" y="262" font-size="17" fill="#142e43" font-weight="400" text-anchor="end">0.077   [0.028, 0.126]</text>
+<text x="35" y="309" font-size="18" fill="#142e43" font-weight="400" text-anchor="start">Appraisal</text>
+<rect x="288.58812" y="301" width="86.2974" height="4" rx="0" fill="#006e62"/>
+<circle cx="331.73724" cy="303" r="7" fill="#006e62"/>
+<rect x="360.044" y="292" width="3" height="22" rx="0" fill="#b14a24"/>
+<text x="925" y="309" font-size="17" fill="#142e43" font-weight="400" text-anchor="end">0.109   [0.058, 0.161]</text>
+<text x="35" y="356" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Input minus reply</text>
+<rect x="388.36080000000004" y="348" width="95.27616000000002" height="4" rx="0" fill="#006e62"/>
+<circle cx="435.99888" cy="350" r="7" fill="#006e62"/>
+<rect x="435.56" y="339" width="3" height="22" rx="0" fill="#b14a24"/>
+<text x="925" y="356" font-size="17" fill="#142e43" font-weight="400" text-anchor="end">0.233   [0.177, 0.290]</text>
+<rect x="34" y="414" width="892" height="1" rx="0" fill="#c9d6d8"/>
+<text x="35" y="452" font-size="16" fill="#465f70" font-weight="400" text-anchor="start">Teal: estimate and 95% HC3 interval     /     Rust: known simulation value     /     1,800 synthetic rows</text>
+</svg>

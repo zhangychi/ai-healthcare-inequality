@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="Arial, sans-serif" role="img"><title>A pooled estimate can hide variation</title>
+<rect x="0" y="0" width="960" height="478" rx="14" fill="#f5f8f8"/>
+<rect x="34" y="30" width="16" height="5" rx="0" fill="#006e62"/>
+<text x="61" y="38" font-size="15" fill="#006e62" font-weight="700" text-anchor="start">SYNTHETIC DATA    /    SITE ANALYSIS</text>
+<text x="34" y="82" font-size="30" fill="#142e43" font-weight="700" text-anchor="start">A pooled estimate can hide variation</text>
+<text x="35" y="115" font-size="18" fill="#465f70" font-weight="400" text-anchor="start">Input minus reply slope by fictional site. Each site has a different imposed carryover.</text>
+<path d="M268 152 L268 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="268" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">-0.1</text>
+<path d="M346 152 L346 359" fill="none" stroke="#465f70" stroke-width="1"/>
+<text x="346" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M424 152 L424 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="424" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M502 152 L502 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="502" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M580 152 L580 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="580" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M658 152 L658 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="658" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M736 152 L736 359" fill="none" stroke="#d4dfe3" stroke-width="1"/>
+<text x="736" y="390" font-size="16" fill="#465f70" font-weight="400" text-anchor="middle">0.5</text>
+<text x="35" y="181" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">Site A</text>
+<text x="112" y="181" font-size="17" fill="#465f70" font-weight="400" text-anchor="start">n = 538</text>
+<path d="M508.46932000000004 176 L701.28922 176" fill="none" stroke="#006e62" stroke-width="4"/>
+<circle cx="604.87888" cy="176" r="7" fill="#006e62"/>
+<path d="M598.72 164 L598.72 188" fill="none" stroke="#b14a24" stroke-width="3"/>
+<text x="920" y="182" font-size="21" fill="#142e43" font-weight="700" text-anchor="end">+0.332</text>
+<text x="35" y="259" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">Site B</text>
+<text x="112" y="259" font-size="17" fill="#465f70" font-weight="400" text-anchor="start">n = 584</text>
+<path d="M384.376 254 L523.0912 254" fill="none" stroke="#006e62" stroke-width="4"/>
+<circle cx="453.7336" cy="254" r="7" fill="#006e62"/>
+<path d="M472.36 242 L472.36 266" fill="none" stroke="#b14a24" stroke-width="3"/>
+<text x="920" y="260" font-size="21" fill="#142e43" font-weight="700" text-anchor="end">+0.138</text>
+<text x="35" y="337" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">Site C</text>
+<text x="112" y="337" font-size="17" fill="#465f70" font-weight="400" text-anchor="start">n = 678</text>
+<path d="M263.76538 332 L378.73582 332" fill="none" stroke="#006e62" stroke-width="4"/>
+<circle cx="321.2506" cy="332" r="7" fill="#006e62"/>
+<path d="M346.0 320 L346.0 344" fill="none" stroke="#b14a24" stroke-width="3"/>
+<text x="920" y="338" font-size="21" fill="#142e43" font-weight="700" text-anchor="end">-0.032</text>
+<rect x="34" y="414" width="892" height="1" rx="0" fill="#c9d6d8"/>
+<text x="35" y="452" font-size="16" fill="#465f70" font-weight="400" text-anchor="start">Teal: estimated contrast and 95% HC3 interval     /     Rust: imposed contrast</text>
+</svg>
